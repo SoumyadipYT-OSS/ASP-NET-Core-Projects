@@ -8,7 +8,7 @@
 
 
 
-Welcome to the ASP.NET Core Projects repository! This repository contains various projects built using ASP.NET Core MVC .NET 8. Each project demonstrates different features and best practices for building robust web applications.
+Welcome to the ASP.NET Core Projects repository! This repository contains various projects built using ASP.NET WebAPI .NET 10 with Angular21, ASP .NET MVC. Each project demonstrates different features and best practices for building robust web applications.
 
 ## Table of Contents 📚
 
@@ -25,7 +25,7 @@ Welcome to the ASP.NET Core Projects repository! This repository contains variou
 
 ## Introduction 🌟
 
-This repository is a collection of ASP.NET Core MVC projects aimed at helping developers learn and implement various features of ASP.NET Core .NET 8. Each project is designed to be a standalone example, showcasing different aspects of web development.
+This repository is a collection of ASP.NET MVC projects aimed at helping developers learn and implement various features of ASP.NET .NET 10 and .NET 8. Each project is designed to be a standalone example, showcasing different aspects of web development.
 
 ## Projects 📂
 
