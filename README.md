@@ -57,6 +57,10 @@ To get started with any of the projects in this repository, follow the instructi
     ```bash
     cd dotNET-8/StudentPortal
     ```
+	or,
+    ```bash
+    cd dotNET-10/FootballApp
+    ```
 
 3. Restore the dependencies:
     ```bash

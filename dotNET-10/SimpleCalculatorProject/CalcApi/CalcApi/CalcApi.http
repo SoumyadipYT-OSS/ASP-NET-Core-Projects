@@ -1,0 +1,6 @@
+@CalcApi_HostAddress = http://localhost:5273
+
+GET {{CalcApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,127 @@
+<div class="calculator-container">
+
+    <div class="calculator-card">
+
+        <!-- Header -->
+        <div class="calculator-header">
+
+            <h2>Simple Calculator</h2>
+
+            <p>ASP.NET Core + Angular + SQL Server</p>
+
+        </div>
+
+        <!-- First Number -->
+        <div class="form-group">
+
+            <label for="firstVal">
+                First Number
+            </label>
+
+            <input id="firstVal" type="number" step="1" [(ngModel)]="firstVal" placeholder="Enter first number"
+                [disabled]="isLoading()" />
+
+        </div>
+
+        <!-- Operation Buttons -->
+        <div class="form-group">
+
+            <label>
+                Select Operation
+            </label>
+
+            <div class="operation-buttons">
+
+                @for (operation of operations; track operation.icon) {
+
+                <button type="button" class="operation-button" [class.active]="
+              selectedOperation() === operation.icon
+            " [disabled]="isLoading()" [attr.aria-pressed]="
+              selectedOperation() === operation.icon
+            " [attr.aria-label]="operation.name" (click)="selectOperation(operation.icon)">
+
+                    {{ operation.icon }}
+
+                </button>
+
+                }
+
+            </div>
+
+        </div>
+
+        <!-- Second Number -->
+        <div class="form-group">
+
+            <label for="secondVal">
+                Second Number
+            </label>
+
+            <input id="secondVal" type="number" step="1" [(ngModel)]="secondVal" placeholder="Enter second number"
+                [disabled]="isLoading()" />
+
+        </div>
+
+        <!-- Equals Button -->
+        <div class="action-buttons">
+
+            <button type="button" class="equal-button" [disabled]="isLoading()" (click)="calculate()">
+
+                @if (isLoading()) {
+
+                Calculating...
+
+                } @else {
+
+                =
+
+                }
+
+            </button>
+
+            <button type="button" class="clear-button" [disabled]="isLoading()" (click)="clear()">
+                Clear
+            </button>
+
+        </div>
+
+        <!-- Result -->
+        <div class="form-group">
+
+            <label for="result">
+                Result
+            </label>
+
+            <input id="result" type="text" [value]="result()" placeholder="Calculation result" readonly />
+
+        </div>
+
+        <!-- Error Message -->
+        @if (errorMessage()) {
+
+        <div class="error-message" role="alert">
+
+            {{ errorMessage() }}
+
+        </div>
+
+        }
+
+        <!-- Calculation ID -->
+        @if (calculationId()) {
+
+        <div class="calculation-info">
+
+            <span>Calculation ID:</span>
+
+            <small>
+                {{ calculationId() }}
+            </small>
+
+        </div>
+
+        }
+
+    </div>
+
+</div>
